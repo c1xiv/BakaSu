@@ -7,7 +7,7 @@
 # 3. 创建 GitHub Release (可选)
 # ========================================
 
-name: v4.2.0-rc3 (35335) Dev
+name: Build GKI Kernels
 
 # 适配 Node.js 24
 env:
